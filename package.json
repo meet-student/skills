@@ -1,13 +1,13 @@
 {
   "name": "skills",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "精选的 Agent Skills 合集",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "mobile-web",
+    "frontend"
+  ],
+  "license": "MIT",
   "packageManager": "pnpm@10.33.0"
 }
